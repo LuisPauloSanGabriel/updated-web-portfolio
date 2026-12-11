@@ -1,0 +1,38 @@
+:root {
+  /* Backgrounds & Surfaces */
+  --bg-surface: #121413;
+  --bg-surface-dim: #121413;
+  --bg-surface-container-lowest: #0d0f0e;
+  --bg-surface-container-low: #1a1c1b;
+  --bg-surface-container: #1e201f;
+  --bg-surface-container-high: #282a29;
+  --bg-surface-container-highest: #333534;
+  --bg-surface-bright: #383a38;
+
+  /* Primary Neon Lime Accents */
+  --color-primary-fixed: #aff743;
+  --color-primary-fixed-dim: #94da23;
+  --color-primary-container: #aff743;
+  --color-on-primary: #213600;
+  --color-on-primary-container: #486f00;
+  --color-on-primary-fixed: #111f00;
+
+  /* Typography & Neutral Colors */
+  --text-on-surface: #e2e3e0;
+  --text-on-surface-variant: #c2cab0;
+  --color-secondary: #c0c9c0;
+  --color-outline: #8c947c;
+  --color-outline-variant: #424936;
+  --color-error: #ffb4ab;
+
+  /* Typography Families */
+  --font-headline: 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-body: 'Inter', sans-serif;
+
+  /* Border Radii */
+  --radius-sm: 0.125rem;
+  --radius-md: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-pill: 0.75rem;
+}
