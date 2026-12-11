@@ -54,14 +54,14 @@ export default function HeroSection() {
                   </div>
 
                   {/* Name, Role Tag & Location */}
-                  <div>
-                    <div className="font-mono-label text-neon mb-1">
+                  <div id="profile-details">
+                    <div id="profile-role" className="font-mono-label text-neon mb-1">
                       // {HERO_PROFILE.roleTag}
                     </div>
-                    <h2 className="font-mono-code text-white fw-semibold mb-1">
+                    <h2 id="profile-name" className="font-mono-code text-white fw-semibold mb-1">
                       {HERO_PROFILE.name} // {HERO_PROFILE.location}
                     </h2>
-                    <div className="font-mono-label text-outline">
+                    <div id="profile-status" className="font-mono-label text-outline">
                       STATUS: VERIFIED ARCHITECT
                     </div>
                   </div>

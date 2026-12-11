@@ -190,7 +190,7 @@ export const CONTACT_CHANNELS = [
   },
   {
     label: 'Discord',
-    handle: 'luis.sangabriel_19951',
+    handle: 'lp.sangabriel03',
     icon: 'forum',
     href: 'https://discord.com/channels/@me',
   },
