@@ -72,6 +72,7 @@ export default function RecentProjects() {
                         href={project.url}
                         className="text-muted-variant text-decoration-none"
                         aria-label={`Inspect ${project.title}`}
+                        target="_blank"
                       >
                         <span className="material-symbols-outlined icon-sm">
                           north_east

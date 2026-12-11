@@ -18,48 +18,48 @@ export const HERO_METRICS = [
 export const FEATURED_PROJECT = {
   windowTitle: 'sys_mon :: aetherium-prod',
   status: 'ONLINE',
-  title: 'KOMUGI',
-  version: 'version 1',
+  title: 'Receipts!',
+  version: 'v1.0.0',
   description:
-    'Komugi is a modern e-commerce platform designed to deliver a smooth and convenient online shopping experience. Featuring a clean, responsive interface and intuitive navigation, it allows users to browse products and explore an organized online store with ease.',
-  impact: 'Simplified the buying process while helping small and medium enterprises transition from traditional selling methods to digital commerce.',
-  tags: ['MongoDB', 'Express.js', 'React', 'Node.js'],
-  liveUrl: 'https://komugi-e-commerce-frontend.vercel.app/',
-  repoUrl: 'https://github.com',
+    '"Receipts!" is a full-stack personal finance tracker designed to give individuals complete clarity and control over their day-to-day cash flow, budgets, and savings milestones. Built with MongoDB, Express.js, React.js, Node.js, and Redis, the platform combines real-time multi-account balance tracking with automated recurring transactions, monthly spending guardrails, and interactive financial analytics—wrapped in a responsive, dual-theme (Light/Dark) interface.',
+  impact: 'Eliminates manual spreadsheet reconciliation and prevents overspending through real-time category budget thresholds (80% warning and 100% exceeded alerts).',
+  tags: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Redis', 'JWT', 'Bcrypt'],
+  liveUrl: '',
+  repoUrl: 'https://github.com/LuisPauloSanGabriel/receipt-finance-tracker-app',
 };
 
-export const PROJECT_CATEGORIES = ['All', 'Full-Stack', 'API & Cloud', 'Open Source'];
+export const PROJECT_CATEGORIES = ['All', 'Full-Stack', 'Testing', 'UI/UX'];
 
 export const RECENT_PROJECTS = [
   {
-    id: 'omniflow-ai',
+    id: 'komugi-e-commerce',
     code: '[SYS_ARCH // 01]',
-    title: 'OmniFlow AI',
+    title: 'Komugi E-Commerce',
     category: 'Full-Stack',
     description:
-      'Autonomous workflow DAG builder and LLM agent router with deterministic state replay, streaming token telemetry, and enterprise SSO.',
-    tags: ['React 19', 'TypeScript', 'Python', 'FastAPI', 'Redis'],
-    url: '#projects',
+      'Komugi is a modern e-commerce platform designed to deliver a smooth and convenient online shopping experience. Featuring a clean, responsive interface and intuitive navigation, it allows users to browse products and explore an organized online store with ease. Simplified the buying process while helping small and medium enterprises transition from traditional selling methods to digital commerce.',
+    tags: ['React', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'Bcrypt'],
+    url: 'https://komugi-e-commerce-frontend.vercel.app/',
   },
   {
-    id: 'pulsepay-engine',
+    id: 'e-commerce-api',
     code: '[SYS_ARCH // 02]',
-    title: 'PulsePay Engine',
-    category: 'API & Cloud',
+    title: 'E-Commerce API Documentation',
+    category: 'Testing',
     description:
-      'High-throughput idempotent ledger and multi-currency settlement API engineered with double-entry ACID guarantees and automated webhook retries.',
-    tags: ['Go', 'PostgreSQL', 'Kafka', 'Docker', 'Terraform'],
-    url: '#projects',
+      'Dynamic E-Commerce Workflow Management. The system features dynamic routes for order processing, real-time inventory updates, and secure user authentication. It also supports seamless automated order reporting and comprehensive product management. Documented Backend API published using Postman',
+    tags: ['Postman', 'REST API', 'API Documentation', 'CRUD Operations', 'HTTP Methods', 'Authentication', 'Authorization' ],
+    url: 'https://documenter.getpostman.com/view/45797389/2sB3QDwYbP',
   },
   {
-    id: 'synthetix-ds',
+    id: 'airline-booking',
     code: '[SYS_ARCH // 03]',
-    title: 'Synthetix Design System',
-    category: 'Open Source',
+    title: 'Airline Booking System Mockup',
+    category: 'UI/UX',
     description:
-      'Zero-runtime accessible UI primitive library and token compiler supporting automated WCAG AAA contrast auditing and multi-brand theming.',
-    tags: ['TypeScript', 'React', 'CSS Tokens', 'Storybook', 'Vitest'],
-    url: '#projects',
+      'Side Project: Conceptual design showcasing an intuitive UI for flight search, seat selection, and booking confirmation, focusing on user experience and workflow efficiency.',
+    tags: ['Figma', 'Mockup', 'UI/UX Design'],
+    url: 'https://www.figma.com/design/ta1Uyf6skbKFJDAkKyhaqV/Skyward-Mockup?node-id=0-1&t=fqmLLYe141TLGVN1-1',
   },
 ];
 
