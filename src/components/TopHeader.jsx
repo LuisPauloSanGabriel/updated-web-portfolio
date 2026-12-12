@@ -16,7 +16,7 @@ export default function TopHeader({ activeSection, onOpenTerminal }) {
             <span className="font-headline fw-bold fs-6 text-white mb-0">
               DEV_ARCH
             </span>
-            <span className="d-inline-flex align-items-center gap-2 ms-2 px-2 py-1 rounded-pill surface-low border-subtle">
+            <span className="d-inline-flex align-items-center gap-2 ms-2 px-2 py-1 rounded-pill surface-low border-subtle d-none d-md-none d-lg-block">
               <span className="pulse-dot-wrapper" aria-hidden="true">
                 <span className="pulse-dot-ping"></span>
                 <span className="pulse-dot-core"></span>
