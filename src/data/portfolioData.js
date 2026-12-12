@@ -197,7 +197,7 @@ export const CONTACT_CHANNELS = [
 ];
 
 export const RESUME_CONFIG = {
-  fileName: 'resume.png',
+  fileName: 'resume.pdf',
   downloadUrl: 'https://drive.google.com/file/d/1TmIwGba4TCB1tY-U3Mg5xd-5r351QQSK/view?usp=sharing',
 };
 
