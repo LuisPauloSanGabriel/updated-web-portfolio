@@ -197,8 +197,8 @@ export const CONTACT_CHANNELS = [
 ];
 
 export const RESUME_CONFIG = {
-  fileName: 'Photo.jpeg',
-  downloadUrl: 'https://drive.google.com/file/d/1-N06eSlcwnA7IkHoEWkdtCfbv1_ZGp7u/view?usp=drive_link',
+  fileName: 'resume.png',
+  downloadUrl: 'https://drive.google.com/file/d/1TmIwGba4TCB1tY-U3Mg5xd-5r351QQSK/view?usp=sharing',
 };
 
 export const TERMINAL_COMMANDS = {
