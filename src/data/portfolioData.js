@@ -24,7 +24,7 @@ export const FEATURED_PROJECT = {
     '"Receipts!" is a full-stack personal finance tracker designed to give individuals complete clarity and control over their day-to-day cash flow, budgets, and savings milestones. Built with MongoDB, Express.js, React.js, Node.js, and Redis, the platform combines real-time multi-account balance tracking with automated recurring transactions, monthly spending guardrails, and interactive financial analytics—wrapped in a responsive, dual-theme (Light/Dark) interface.',
   impact: 'Eliminates manual spreadsheet reconciliation and prevents overspending through real-time category budget thresholds (80% warning and 100% exceeded alerts).',
   tags: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Redis', 'JWT', 'Bcrypt'],
-  liveUrl: '',
+  liveUrl: 'https://receipts-financial-tracker.vercel.app/',
   repoUrl: 'https://github.com/LuisPauloSanGabriel/receipt-finance-tracker-app',
 };
 
