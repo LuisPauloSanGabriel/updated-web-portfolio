@@ -1,8 +1,16 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import { Notyf } from 'notyf';
 import { CONTACT_CHANNELS } from '../data/portfolioData';
 
 export default function ContactSection() {
+
+  const notyf = new Notyf();
+
+  const WEB3FORMS_ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
+
+  const [isLoading, setIsLoading] = useState(false);
+
   const [formData, setFormData] = useState({
     fullName: '',
     email: '',
@@ -16,9 +24,42 @@ export default function ContactSection() {
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
+
+    setIsLoading(true);
+
+    try{
+        const response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                Accept: "application/json",
+            },
+            body: JSON.stringify({
+                access_key: WEB3FORMS_ACCESS_KEY,
+                subject: formData.subject,
+                name: formData.fullName,
+                email: formData.email,
+                message: formData.brief,
+            }),
+        });
+        const result = await response.json();
+
+        if (result.success) {
+            console.log(result);
+            notyf.success("Message Sent!");
+            setIsLoading(false);
+            setSubmitted(true);
+        }
+
+    } catch (error) {
+        console.log(error);
+        notyf.error("Failed to send message.");
+        setIsLoading(false);
+    }
+
+    
   };
 
   return (
@@ -70,7 +111,7 @@ export default function ContactSection() {
                           setFormData({
                             fullName: '',
                             email: '',
-                            scope: 'Full-Stack Web Application ($15k - $30k)',
+                            subject: '',
                             brief: '',
                           });
                         }}
@@ -120,7 +161,7 @@ export default function ContactSection() {
 
                       <div className="mb-3">
                         <label
-                          htmlFor="scope"
+                          htmlFor="subject"
                           className="form-label font-mono-label text-muted-variant"
                         >
                           // EMAIL SUBJECT
@@ -177,6 +218,7 @@ export default function ContactSection() {
                       href={channel.href}
                       className="card terminal-card text-decoration-none"
                       target="_blank"
+                      rel="noopener noreferrer"
                     >
                       <div className="card-body p-3 p-sm-4 d-flex flex-column">
                         <div className="d-flex align-items-center justify-content-between mb-3">

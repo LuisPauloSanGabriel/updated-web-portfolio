@@ -1,4 +1,5 @@
 import React from 'react';
+import dev_arch from '../assets/dev_arch.png';
 
 export default function TopHeader({ activeSection, onOpenTerminal }) {
   return (
@@ -8,21 +9,22 @@ export default function TopHeader({ activeSection, onOpenTerminal }) {
           {/* Left: Brand Logo + DEV_ARCH + Live Availability */}
           <a
             href="#overview"
-            className="d-flex align-items-center gap-2 text-decoration-none"
+            className="d-flex align-items-center gap-1 text-decoration-none"
           >
-            <span className="badge badge-neon px-2 py-1 d-inline-flex align-items-center">
+            <img src={dev_arch} width={50} height={50}/>
+{/*            <span className="badge badge-neon px-2 py-1 d-inline-flex align-items-center">
               <span className="material-symbols-outlined icon-sm">terminal</span>
-            </span>
+            </span>*/}
             <span className="font-headline fw-bold fs-6 text-white mb-0">
               DEV_ARCH
             </span>
-            <span className="d-inline-flex align-items-center gap-2 ms-2 px-2 py-1 rounded-pill surface-low border-subtle d-none d-md-none d-lg-block">
+            {/*<span className="d-inline-flex align-items-center gap-2 ms-2 px-2 py-1 rounded-pill surface-low border-subtle">
               <span className="pulse-dot-wrapper" aria-hidden="true">
                 <span className="pulse-dot-ping"></span>
                 <span className="pulse-dot-core"></span>
               </span>
               <span className="font-mono-label text-neon">Available Q2</span>
-            </span>
+            </span>*/}
           </a>
 
           {/* Right: Breadcrumb, Interactive Terminal Trigger & Avatar */}

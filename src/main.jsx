@@ -4,6 +4,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap/dist/js/bootstrap.bundle.min.js';
 import './styles/variables.css';
 import './styles/main.css';
+import 'notyf/notyf.min.css';
 import App from './App.jsx';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
